@@ -1,4 +1,4 @@
-| RRTM SW Version | Release Date | Modifications |
+| RRTM_SW Version | Release Date | Modifications |
 | :---: | :---: | :--- |
 | v2.7.2 | March 2014 | Public Release <ul><li> Current publicly released version.</li></ul> |
 | v2.7.1 | March 2010 | Internal Release Only <ul><li> Added two more digits to the read statement for the SOLVAR variable (rrtm.f, line 9020) </li></ul>|
