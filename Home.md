@@ -2,10 +2,10 @@
 
 ### Key features of RRTM_SW are:
 
-    * K-distributions are obtained directly from a line-by-line radiative transfer code, 
-      [LBLRTM](https://www.github.com/AER-RC/LBLRTM), which has been extensively validated 
-      against observations, principally at the ARM SGP site
-    * Fluxes and cooling rates are calculated over fourteen contiguous bands in the  shortwave (820-50000 cm-1)
+    * K-distributions are obtained directly from a line-by-line radiative transfer code, [LBLRTM]
+      (https://www.github.com/AER-RC/LBLRTM), which has been extensively validated against observations, 
+      principally at the ARM SGP site
+    * Fluxes and cooling rates are calculated over fourteen contiguous bands in the shortwave (820-50000 cm-1)
     * Modeled sources of extinction are water vapor, carbon dioxide, ozone, methane, oxygen, aerosols, and Rayleigh scattering
     * DISORT is used to perform scattering calculations
     * Agreement with line-by-line calculations: 1 W/m2 for direct irradiance, 2 W/m2 for diffuse irradiance
