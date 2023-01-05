@@ -1,4 +1,4 @@
-## RRTM_SW is a rapid radiative transfer model which utilizes the correlated-k approach to calculate fluxes and heating rates efficiently and accurately.
+## RRTM_SW is a broadband rapid radiative transfer model that utilizes the correlated-k approach to calculate shortwave fluxes and heating rates efficiently and accurately.
 
 ### Key features of RRTM_SW are:
 
